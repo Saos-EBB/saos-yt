@@ -4,6 +4,8 @@
 
 A keyboard-driven YouTube music player in its own window. It has no thumbnails, no recommendations and no ads, and it plays your queue without gaps.
 
+![SAOS YT: Suche als Tabelle, Queue mit Bereichen je Eintrag, zwei Player-Tabs](docs/screen.png)
+
 > **Windows:** [github.com/Saos-EBB/myTube-windows](https://github.com/Saos-EBB/myTube-windows) · Windows-Version / Windows version
 
 ---
