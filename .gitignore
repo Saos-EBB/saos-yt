@@ -3,3 +3,4 @@ apps/yt-skin/lokal
 apps/yt-skin/lokal-liste.json
 apps/yt-lokal/liste.js
 __pycache__/
+.claude/
